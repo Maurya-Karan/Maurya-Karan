@@ -45,13 +45,3 @@ I'm a software engineer focused on building fast, lightweight systems that respe
     </td>
   </tr>
 </table>
-
----
-
-### Architecture & Focus
-
-```mermaid
-graph LR
-    A["⚡ Native Utilities"] --> B["Go · Gio UI · Win32 / Cocoa"]
-    C["🔍 Backend & Data"] --> D["High-Throughput Parsers · SQLite · APIs"]
-    E["🌐 Edge & IoT"] --> F["ESP32 · Raspberry Pi · MQTT · Local AI"]
