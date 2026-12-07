@@ -1,27 +1,57 @@
-# 💫 About Me:
-I'm a passionate developer with a strong foundation in Java, JavaScript, C, and C++. I enjoy building modern web applications and have hands-on experience with React, Tailwind CSS, Node.js, and MongoDB. My focus is on creating clean, efficient, and user-friendly solutions that make a difference. I'm always eager to learn new technologies and take on challenging projects.
+<div align="center">
 
+# Karan Maurya
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/karan_m0810) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/karan-maurya-13b88421b) 
+**Backend Systems &nbsp;·&nbsp; Native Utilities &nbsp;·&nbsp; Local-First Edge**
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Adobe Illustrator](https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=for-the-badge&logo=adobe%20illustrator&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Maurya-Karan&theme=dark&hide_border=true&include_all_commits=true&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=Maurya-Karan&theme=dark&hide_border=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Maurya-Karan&theme=dark&hide_border=true&include_all_commits=true&count_private=false&layout=compact)
+<a href="https://mauryakaran.com"><kbd> 🌐 mauryakaran.com </kbd></a> &nbsp;
+<a href="https://linkedin.com/in/karan-maurya-13b88421b"><kbd> in LinkedIn </kbd></a> &nbsp;
+<a href="https://instagram.com/karan_m0810"><kbd> 📷 Instagram </kbd></a>
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Maurya-Karan&theme=radical&no-frame=true&no-bg=true&margin-w=4)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Maurya-Karan&limit=5&theme=dark&combine_all_yearly_contributions=true)
+</div>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=Maurya-Karan&icon=6&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### About Me
+
+I'm a software engineer focused on building fast, lightweight systems that respect hardware limits—favoring native binaries, event-driven architecture, and offline-first execution over bloated frameworks.
+
+- **Background:** MCA graduate from VIT Vellore.
+- **Core Focus:** High-throughput backend services in Go, native cross-platform desktop utilities, and Web Development with MERN Technologies.
+
+> [!NOTE]
+> **Currently building [Unfoldex](https://github.com/Maurya-Karan)** — a lightweight, native multi-folder Quick Look utility written in Go and Gio UI. Press <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Space</kbd> to preview directories instantly without leaving your workflow.
+
+---
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/Maurya-Karan/Unfoldex">Unfoldex</a></strong><br/>
+      <sub>Cross-platform Quick Look preview utility with global hotkeys and GPU-accelerated rendering.</sub><br/><br/>
+      <code>Go</code> <code>Gio UI</code> <code>Win32 / Cocoa</code>
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/Maurya-Karan/Distinx">LogPass</a></strong><br/>
+      <sub>High-throughput (&gt;100k logs/sec) structural log parser paired with Isolation Forest anomaly detection.</sub><br/><br/>
+      <code>Go</code> <code>Python</code> <code>Scikit-learn</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://mauryakaran.com">CLI &amp; Web Systems</a></strong><br/>
+      <sub>SQLite-backed URL shorteners, multi-threaded crawlers, and full-stack web tools.</sub><br/><br/>
+      <code>Go</code> <code>Java</code> <code>TypeScript</code> <code>SQLite</code>
+    </td>
+  </tr>
+</table>
+
+---
+
+### Architecture & Focus
+
+```mermaid
+graph LR
+    A["⚡ Native Utilities"] --> B["Go · Gio UI · Win32 / Cocoa"]
+    C["🔍 Backend & Data"] --> D["High-Throughput Parsers · SQLite · APIs"]
+    E["🌐 Edge & IoT"] --> F["ESP32 · Raspberry Pi · MQTT · Local AI"]
